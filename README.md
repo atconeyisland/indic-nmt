@@ -8,8 +8,8 @@ A Transformer-based multilingual NMT engine built from scratch in PyTorch, suppo
 
 | Language Pair | BLEU Score |
 |---------------|------------|
-| English → Telugu | 16.78 |
-| English → Tamil | 11.71 |
+| English → Telugu | 11.71 |
+| English → Tamil | 16.78 |
 | English → Hindi | 6.45 |
 
 > BLEU 10–20 is considered reasonable for low-resource student models. Google Translate achieves ~35 on the same pairs with 1000× more data.
