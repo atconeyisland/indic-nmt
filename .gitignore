@@ -1,0 +1,7 @@
+__pycache__/
+*.pt
+*.ckpt
+data/raw/
+data/processed/
+logs/
+.env
